@@ -1,0 +1,229 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Beacon East — Education</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,100&amp;family=Figtree:wght@400..800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1F1A1C}a:hover{color: #9E3B2F}
+.be{font-family:Figtree,'Segoe UI',system-ui,sans-serif;color:#1F1A1C;background:#FBF1E4;font-size:17px;line-height:27px}
+.be h1,.be h2,.be h3,.be .num,.be .word{font-family:Fraunces,Georgia,serif;font-weight:600;font-variation-settings:"SOFT" 100;letter-spacing:-0.01em;margin:0;text-wrap:balance}
+.be a{color: #9E3B2F}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;border:2px solid transparent;font:700 16px/20px Figtree,system-ui,sans-serif;text-decoration:none;box-sizing:border-box}
+.be .btn-primary{background:#B8483A;color:#FFFFFF}
+.be .btn-primary:hover{background:#9E3B2F;color:#FFFFFF}
+.be .btn-outline{background:transparent;color:#1F1A1C;border-color:#1F1A1C}
+.be .btn-outline:hover{background:#FBF1E4}
+.be .tlink{font-weight:700;color: #9E3B2F;text-decoration:underline;text-decoration-color:#EFC760;text-decoration-thickness:3px;text-underline-offset:4px}
+.nav{display:flex;align-items:center;justify-content:space-between;height:80px;gap:24px}
+.navlinks{display:flex;gap:28px;align-items:center;font-weight:600;font-size:16px}
+.be .navlinks a{color:#1F1A1C;text-decoration:none}
+.be .navlinks a:hover{color: #9E3B2F}
+.foot{background:#FBF1E4;padding:72px 0 40px;font-size:16px;line-height:24px}
+.be .foot a{color:#1F1A1C}
+.foot-cols{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:32px}
+.foot-col{display:flex;flex-direction:column;gap:8px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px;box-sizing:border-box}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:64px;align-items:center}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.navlinks{display:flex;gap:28px;align-items:center}
+@media (max-width:900px){.g3,.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g2,.split{grid-template-columns:minmax(0,1fr);gap:32px}.navlinks{display:none}.hero-h{font-size:38px !important}.h2{font-size:32px !important}.pad{padding:56px 24px !important}.flip{order:-1}}
+@media (max-width:560px){.g3,.g4{grid-template-columns:minmax(0,1fr)}.wrap{padding:0 16px}.pad{padding:48px 16px !important}}
+.foot-col{min-width:0}.foot-col a{overflow-wrap:anywhere}
+@media (max-width:600px){.be img[style*="right: -20px"]{right:8px !important}}
+.ft{padding:40px 0 28px !important}.ft-row{display:flex;justify-content:space-between;align-items:center;gap:12px 32px;flex-wrap:wrap}.be a.ft-logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:#1F1A1C}.ft-links{display:flex;flex-wrap:wrap;gap:6px 20px;font-weight:600;font-size:15px}.be .ft-links a{text-decoration:none}.ft-contact{margin-top:20px;padding-top:20px;border-top:1px solid #E9DCCB;font-size:15px}.ft-contact a{overflow-wrap:anywhere}.ft-small{margin:16px 0 0;font-size:13px;line-height:20px;color:#6B5F60}@media (max-width:600px){.ft-row{flex-direction:column;align-items:flex-start}.ft-contact{gap:6px}}.be a.more-card{display:flex;gap:20px;align-items:center;border:2px solid;border-radius:12px;padding:14px;text-decoration:none;color:#1F1A1C;min-width:0;transition:transform .2s ease}.be a.more-card:hover{transform:translateY(-2px)}.more-card img{width:112px;height:112px;object-fit:cover;border-radius:8px;flex:none;display:block}.more-txt{display:flex;flex-direction:column;gap:4px;min-width:0}.more-tag{font:700 13px/16px Figtree,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}.more-line{font-family:Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100;font-weight:600;font-size:22px;line-height:1.25}.more-go{font-weight:700}@media (max-width:560px){.more-card img{width:88px;height:88px}.more-line{font-size:19px}}/*TYPO*/
+.be h1{font-size:72px !important;line-height:76px !important;letter-spacing:-0.02em !important}
+.be h2,.be .h2{font-size:44px !important;line-height:50px !important;letter-spacing:-0.015em !important}
+.be h3,.be .pr-pill,.be .pg-t{font-size:26px !important;line-height:32px !important}
+.be .stat .num{font-size:40px;line-height:44px}
+.be .im4 .stat .num{font-size:34px;line-height:38px}
+.be .label{font-size:13px;letter-spacing:.12em}
+.be .sp-sub{font-size:20px;line-height:30px;font-weight:400}
+.be .navlinks,.be .ft-links,.be .pg-go,.be .gv-amt b small,.be .ed-foot,.be .ed-fig figcaption,.be .tx-foot,.be .hero-note{font-weight:700}
+.be .pr-go,.be .im-note,.be .facts,.be .gv-k,.be .dn-by span{font-weight:400}
+.be .dn-q{font-weight:400;font-style:italic}
+.be .gv-amt b{font-weight:600}
+.be .dn-sec{border-top:1px solid #E9DCCB}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media (max-width:1100px){.be h1{font-size:56px !important;line-height:60px !important}}
+@media (max-width:700px){.be h1{font-size:44px !important;line-height:48px !important}.be h2,.be .h2{font-size:30px !important;line-height:36px !important}.be h3,.be .pr-pill,.be .pg-t{font-size:22px !important;line-height:28px !important}.be .stat .num{font-size:34px;line-height:38px}.be .sp-sub{font-size:18px;line-height:28px}}
+/*SPACE*/
+:root{--sec:96px;--band:72px}
+.be .im-sec{padding:var(--band) 0}
+.be .im4 .stat{padding:20px 24px}
+.be .gv-amts{gap:16px}
+.be .ed-give .wrap,.be .gv .wrap{padding-top:var(--band) !important;padding-bottom:var(--band) !important}
+.be .dn-sec{padding:var(--band) 0}
+.be .ft{padding:48px 0 40px !important}
+.be .page-hero.lib-hero{padding-bottom:48px !important}
+@media (max-width:700px){:root{--sec:64px;--band:48px}.be .ft{padding:40px 0 32px !important}.be .page-hero{padding:64px 0 40px}.be .page-hero.lib-hero{padding-bottom:32px !important}.be .pr-fig{aspect-ratio:4/3 !important}.be .gv-amt{display:grid;grid-template-columns:96px minmax(0,1fr);align-items:center;column-gap:12px;padding:12px 16px}.be .gv-amt span{margin-top:0}}
+/*MOB*/
+.mnav{display:none}
+.be section{scroll-margin-top:80px}
+.be h1{overflow-wrap:anywhere}
+.be .nav>a:first-child{padding:6px 0}
+.be .ft-links a{display:inline-block;padding:10px 0}
+.be .ft-contact a{display:inline-block;padding:12px 0}
+.be a.hero-give{display:inline-block;margin-top:20px;padding:11px 0;font-weight:700;font-size:17px;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+@media (max-width:900px){
+.mnav{display:block;margin-left:auto}
+.mnav summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:2px solid #1F1A1C;border-radius:999px;font:700 15px/20px Figtree,system-ui,sans-serif;color:#1F1A1C}
+.mnav summary::-webkit-details-marker{display:none}
+.mnav summary .bars{width:16px;height:2px;background:#1F1A1C;box-shadow:0 -5px 0 #1F1A1C,0 5px 0 #1F1A1C}
+.mnav[open] summary .bars{box-shadow:none;background:transparent;position:relative}
+.mnav[open] summary .bars::before,.mnav[open] summary .bars::after{content:"";position:absolute;left:0;top:0;width:16px;height:2px;background:#1F1A1C;transform:rotate(45deg)}
+.mnav[open] summary .bars::after{transform:rotate(-45deg)}
+.mnav-panel{position:absolute;left:0;right:0;top:100%;background:#FBF1E4;border-bottom:1px solid #E9DCCB;box-shadow:0 12px 24px rgba(31,26,28,.08);padding:8px 16px 16px}
+.be .mnav-panel a{display:flex;align-items:center;min-height:48px;padding:0 4px;border-bottom:1px solid #E9DCCB;font-weight:700;font-size:18px;color:#1F1A1C;text-decoration:none}
+.be .mnav-panel a:last-child{border-bottom:0}
+.be .mnav-panel a[aria-current]{color:#9E3B2F}
+.be .nav .btn{margin-left:8px}
+}
+@media (max-width:700px){
+.be .nav{height:64px;gap:8px}
+.be .nav>a:first-child svg{width:36px;height:36px}
+.be .nav .word{font-size:22px !important;white-space:nowrap}
+.be .ft-links{gap:0 20px}
+.be .ft-contact{flex-direction:column;align-items:flex-start;gap:0}
+.be .ft-contact>span{display:flex;flex-direction:column}
+.be .ft-dot{display:none}
+.be .sp-fig{aspect-ratio:4/3 !important}
+.be .im4 .stat{padding:16px}
+.be .im4 .stat .label{letter-spacing:.04em}
+.be a.ft-logo{padding:6px 0}
+}
+@media (max-width:420px){.be .nav .word{font-size:19px !important}.be .nav>a:first-child{gap:8px !important}.mnav summary{padding:0 12px}.be .nav .btn{padding:0 18px}}
+@media (max-width:359px){
+.be h1{font-size:36px !important;line-height:40px !important}
+.be .nav .word{display:none}
+.be .g4,.be .im4{grid-template-columns:minmax(0,1fr) !important}
+.be .mulu [style*="repeat(3"]{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+}
+</style>
+<style>body{background:#F7E8D8;margin:0}body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:#F7E8D8}</style><script>try{history.scrollRestoration="manual"}catch(e){}function __top(){if(location.hash)return;window.scrollTo(0,0);try{document.documentElement.scrollIntoView({block:"start"})}catch(e){}}__top();addEventListener("DOMContentLoaded",__top);addEventListener("load",__top);addEventListener("pageshow",__top);</script></head><body>
+<div class="be" style="font-size: 18px; line-height: 1.6">
+<header style="position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: #FBF1E4; border-bottom: 1px solid #E9DCCB">
+<div class="wrap nav">
+<a href="index.html" style="display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: #1F1A1C">
+<svg width="44" height="44" viewBox="0 0 200 200" aria-hidden="true" style="display: block; flex: none"><circle cx="100" cy="100" r="94" fill="#EE7D6C" stroke="#1F1A1C" stroke-width="6"/><g transform="translate(-6,0)"><rect x="56" y="30" width="18" height="134" fill="#1F1A1C"/><circle cx="114" cy="120" r="38" fill="#EFC760" stroke="#1F1A1C" stroke-width="14"/><path d="M93,122.0 A21,21 0 0 1 135,122.0 Z" fill="#75B983"/><path d="M93,122.0 A21,21 0 0 0 130.5,134.9 L117.2,122.0 Z" fill="#78A7EA"/><path d="M93,122 H135 A21,21 0 1 0 130.5,134.9" fill="none" stroke="#1F1A1C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+<span class="word" style="font-size: 26px; line-height: 1">beacon east</span>
+</a>
+<nav class="navlinks" aria-label="Main">
+<a href="education.html" aria-current="page" style="border-bottom: 3px solid #EE7D6C; padding-bottom: 4px">Education</a>
+<a href="entrepreneurship.html">Entrepreneurship</a>
+<a href="wash.html">WASH</a>
+<a href="about.html">About</a>
+</nav>
+<details class="mnav"><summary aria-label="Open menu"><span class="bars" aria-hidden="true"></span>Menu</summary><nav class="mnav-panel" aria-label="Main menu">
+<a href="education.html" aria-current="page">Education</a>
+<a href="entrepreneurship.html">Entrepreneurship</a>
+<a href="wash.html">WASH</a>
+<a href="about.html">About</a>
+</nav></details>
+<a class="btn btn-primary" href="https://www.canadahelps.org/en/dn/67605" target="_blank" rel="noopener">Donate</a>
+</div>
+</header>
+<section class="split" style="background: #FCDDD6; color: #1F1A1C; min-height: 600px">
+<div class="pad" style="padding: 96px 64px 96px max(32px, calc((100vw - 1200px) / 2 + 32px)); display: flex; flex-direction: column; justify-content: center; background: #FCDDD6">
+<p style="margin: 0 0 20px; color: #9E3B2F; font-family: Figtree, system-ui, sans-serif; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 13px">Education scholarships</p>
+<h1 class="hero-h" style="margin: 0; font-family: Fraunces, Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 52px; line-height: 1.08; letter-spacing: -0.01em; color: #1F1A1C">Educate a girl. <span style="color: #9E3B2F">Change a generation.</span></h1>
+<div style="width: 56px; height: 4px; background: #EE7D6C; margin: 32px 0 24px; border-radius: 2px"></div>
+<p style="margin: 0; max-width: 520px; color: #3D3436; font-size: 20px">Post-secondary scholarships let young women leave home to study, graduate, and become self-sufficient.</p>
+<a class="hero-give" href="https://www.canadahelps.org/en/dn/67605" target="_blank" rel="noopener" style="color: #9E3B2F">Give to our programs →</a>
+</div>
+<div style="position: relative; min-height: 420px; background: #FCDDD6">
+<img src="img/431573c59e441179e668f75809814a9c.jpg" alt="A young teacher in a white coat writing on a classroom chalkboard" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; object-position: 45% center">
+<p style="position: absolute; left: 32px; bottom: 32px; right: 32px; margin: 0; max-width: max-content; background: #EE7D6C; color: #1F1A1C; font-family: Figtree, system-ui, sans-serif; font-weight: 700; font-size: 17px; line-height: 1.35; padding: 10px 16px; border-radius: 4px">65 scholarships awarded to young women</p>
+</div>
+</section>
+<section style="background: #FBF1E4; padding: 48px 0">
+<div class="wrap" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; text-align: center">
+<div><div style="font-family: Fraunces, Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 46px; line-height: 1; color: #1F1A1C">65</div><div style="margin-top: 10px; font-weight: 700; font-size: 16px; color: #3D3436">scholarships awarded</div></div>
+<div><div style="font-family: Fraunces, Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 46px; line-height: 1; color: #9E3B2F">10</div><div style="margin-top: 10px; font-weight: 700; font-size: 16px; color: #3D3436">scholarships awarded per year</div></div>
+<div><div style="font-family: Fraunces, Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 46px; line-height: 1; color: #1F1A1C">2020</div><div style="margin-top: 10px; font-weight: 700; font-size: 16px; color: #3D3436">awarding since</div></div>
+</div>
+</section>
+<section style="padding: var(--sec) 0; border-top: 1px solid #E9DCCB">
+<div class="wrap g2">
+<figure class="flip" style="margin: 0; position: relative">
+<img src="img/297b2c27b50fce40f42349a3161814b9.jpg" alt="Lidiya smiling in her graduation cap, gown and Class of 2025 stole, on a coral background" style="width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 8px; display: block; background: #FBF1E4">
+<img src="img/290b23ac247e99be2888cc83a6769e02.jpg" alt="Lidiya celebrating her graduation" style="position: absolute; right: -20px; bottom: 56px; width: 34%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; border: 6px solid #FFFFFF; display: block">
+<figcaption style="margin-top: 12px; color: #6B5F60; font-size: 14px">Lidiya, Class of 2025</figcaption>
+</figure>
+<div>
+<p style="margin: 0 0 14px; color: #9E3B2F; font-family: Figtree, system-ui, sans-serif; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 13px">Meet Lidiya · 2024 scholarship recipient</p>
+<h2 class="h2" style="margin: 0; font-family: Fraunces, Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 42px; line-height: 1.12">A diploma that <span style="color: #9E3B2F">wouldn’t have been possible.</span></h2>
+<p style="margin: 24px 0 0; color: #3D3436; font-size: 19px">Lidiya received a Beacon East scholarship in 2024 and graduated in 2025 with her diploma in Accounting and Finance.</p>
+<p style="margin: 14px 0 0; color: #3D3436; font-size: 19px">Building on that start, Lidiya has since earned a grant from another organization to continue her studies in International Relations. When she graduates, she hopes to work in the international development sector.</p>
+<blockquote style="margin: 32px 0 0; padding: 28px 32px; background: #FBF1E4; border-radius: 8px; font-family: Figtree, system-ui, sans-serif; font-weight: 700; font-size: 22px; line-height: 1.45; color: #1F1A1C">“Because of your generosity, I was able to complete my diploma studies in Accounting and Finance, something that would not have been possible without your help.”
+<footer style="margin-top: 14px; font-family: Figtree, system-ui, sans-serif; font-weight: 700; font-size: 16px; color: #6B5F60">Lidiya, 2024 scholarship recipient</footer>
+</blockquote>
+</div>
+</div>
+</section>
+<section style="padding: var(--sec) 0; border-top: 1px solid #E9DCCB">
+<div class="wrap">
+<h2 class="h2" style="margin: 0; max-width: 760px; font-family: Fraunces, Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 40px; line-height: 1.15">Investing in <span style="color: #9E3B2F">the next generation.</span></h2>
+<div class="g3" style="margin-top: 44px">
+<img src="img/b07bf169a74941c500f0b597f3a52502.jpg" alt="Portrait of a young woman with braided hair leaning against a red wall" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% center; border-radius: 8px; display: block">
+<img src="img/6ac7110a2a11ac6853e6a08bb91f1a7b.jpg" alt="Portrait of a smiling woman in a red checked shirt in front of a green wall" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% center; border-radius: 8px; display: block">
+<img src="img/446ce6e28737ebe0d6cf18c5edf111f0.jpg" alt="Portrait of a smiling woman in a floral blouse beside a wooden fence" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: 50% center; border-radius: 8px; display: block">
+</div>
+</div>
+</section>
+<section style="background: #FBF1E4; padding: var(--sec) 0; border-top: 1px solid #E9DCCB">
+<div class="wrap">
+<p style="margin: 0 0 14px; color: #9E3B2F; font-family: Figtree, system-ui, sans-serif; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 13px">How scholarships work</p>
+<h2 class="h2" style="margin: 0; max-width: 780px; font-family: Fraunces, Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 44px; line-height: 1.12">From acceptance letter <span style="color: #9E3B2F">to graduation day.</span></h2>
+<ol class="g4" style="list-style: none; padding: 0; margin: 56px 0 0">
+<li style="border-top: 3px solid #1F1A1C; padding-top: 20px"><div style="font-family: Figtree, system-ui, sans-serif; font-weight: 700; color: #9E3B2F; font-size: 14px">01</div><h3 style="margin: 6px 0 8px; font-family: Fraunces, Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 24px">Listen</h3><p style="margin: 0; color: #3D3436; font-size: 17px">We learn from our Ethiopian partners which young women need support to continue their studies.</p></li>
+<li style="border-top: 3px solid #1F1A1C; padding-top: 20px"><div style="font-family: Figtree, system-ui, sans-serif; font-weight: 700; color: #9E3B2F; font-size: 14px">02</div><h3 style="margin: 6px 0 8px; font-family: Fraunces, Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 24px">Award</h3><p style="margin: 0; color: #3D3436; font-size: 17px">A scholarship helps a young woman leave home to attend college or university.</p></li>
+<li style="border-top: 3px solid #1F1A1C; padding-top: 20px"><div style="font-family: Figtree, system-ui, sans-serif; font-weight: 700; color: #9E3B2F; font-size: 14px">03</div><h3 style="margin: 6px 0 8px; font-family: Fraunces, Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 24px">Graduate</h3><p style="margin: 0; color: #3D3436; font-size: 17px">She completes her program, like Lidiya’s diploma in Accounting and Finance.</p></li>
+<li style="border-top: 3px solid #B8483A; padding-top: 20px"><div style="font-family: Figtree, system-ui, sans-serif; font-weight: 700; color: #9E3B2F; font-size: 14px">04</div><h3 style="margin: 6px 0 8px; font-family: Fraunces, Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 24px">Give back</h3><p style="margin: 0; color: #3D3436; font-size: 17px">Self-sufficient graduates support their families and lift their communities.</p></li>
+</ol>
+</div>
+</section>
+<section id="give" style="background: #EFC760; color: #1F1A1C; padding: var(--band) 0">
+<div class="wrap">
+<div style="text-align: center; max-width: 720px; margin: 0 auto">
+<p style="margin: 0 0 14px; color: #1F1A1C; font-family: Figtree, system-ui, sans-serif; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 13px">Join us</p>
+<h2 class="h2" style="margin: 0; font-family: Fraunces, Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 44px; line-height: 1.12">Help a young woman <span style="color: #9E3B2F">finish her education.</span></h2>
+<p style="margin: 18px 0 0; color: #3D3436; font-size: 19px">We aim to fund 10 new scholarships every year.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; margin-top: 56px; max-width: 760px; margin-left: auto; margin-right: auto">
+<div style="background: #EE7D6C; color: #1F1A1C; border-radius: 8px; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><div style="font-family: Fraunces, Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 40px; line-height: 1">$100<span style="font-size: 17px; font-weight: 400">/mo</span></div><p style="margin: 0; font-weight: 700">Sponsors a young woman’s scholarship, month by month.</p></div>
+<div style="background: #FBF1E4; border-radius: 8px; padding: 32px 28px; display: flex; flex-direction: column; gap: 12px"><div style="font-family: Fraunces, Georgia, serif; font-variation-settings: 'SOFT' 100; font-weight: 600; font-size: 40px; line-height: 1">$1,000<span style="font-size: 17px; font-weight: 400; color: #3D3436"> once</span></div><p style="margin: 0; color: #3D3436">Funds a full scholarship for one young woman.</p></div>
+</div>
+<div style="display: flex; justify-content: center; gap: 16px; margin-top: 48px; flex-wrap: wrap">
+<a href="https://www.canadahelps.org/en/dn/67605" target="_blank" rel="noopener" style="background: #B8483A; color: #FFFFFF; text-decoration: none; font-family: Figtree, system-ui, sans-serif; font-weight: 700; padding: 16px 34px; border-radius: 999px">Give monthly</a>
+<a href="https://www.canadahelps.org/en/dn/67605" target="_blank" rel="noopener" style="color: #1F1A1C; text-decoration: none; font-family: Figtree, system-ui, sans-serif; font-weight: 700; padding: 15px 33px; border-radius: 999px; border: 1px solid #1F1A1C">Make a one-time gift</a>
+</div>
+<p style="margin: 22px 0 0; text-align: center; color: #1F1A1C; font-size: 15px">On CanadaHelps, you choose which fund your gift supports. The examples above show what a gift to Programs can do.<br>Registered Canadian charity · Tax receipts issued · Charitable registration no. 712161884 RR 0001</p>
+<p style="margin: 8px 0 0; text-align: center; color: #1F1A1C; font-size: 15px">Not ready to give? Follow us on <a href="https://www.instagram.com/beaconeastcharity/" target="_blank" rel="noopener" style="color: #1F1A1C; font-weight: 700">Instagram</a> and <a href="https://www.facebook.com/BeaconEastCharity/" target="_blank" rel="noopener" style="color: #1F1A1C; font-weight: 700">Facebook</a>.</p>
+</div>
+</section>
+<section style="background: #FBF1E4; padding: var(--band) 0; border-top: 1px solid #E9DCCB">
+<div class="wrap">
+<p style="margin: 0 0 20px; color: #1F1A1C; font-family: Figtree, system-ui, sans-serif; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 13px">More of our work</p>
+<div class="g2" style="gap: 20px">
+<a class="more-card" href="entrepreneurship.html" style="background: #DCEEDF; border-color: #75B983"><img src="img/6d3506ab8b80d08edc427e125f91252f.jpg" alt="Women seated in a row, smiling during an entrepreneurship training session"><span class="more-txt"><span class="more-tag" style="color: #24663F">Entrepreneurship</span><span class="more-line">Entrepreneurship equals empowerment.</span><span class="more-go" style="color: #24663F">Explore&nbsp;→</span></span></a>
+<a class="more-card" href="wash.html" style="background: #DCE7F9; border-color: #78A7EA"><img src="img/523121727a6dc289d2300a6c0fc0809f.jpg" alt="Hands filling jerrycans with water"><span class="more-txt"><span class="more-tag" style="color: #1F5A9E">WASH</span><span class="more-line">Clean water, close to home.</span><span class="more-go" style="color: #1F5A9E">Explore&nbsp;→</span></span></a>
+</div>
+</div>
+</section>
+<!-- FOOTER: compact -->
+<footer class="foot ft">
+<div class="wrap">
+<div class="ft-row">
+<a href="index.html" class="ft-logo"><svg width="32" height="32" viewBox="0 0 200 200" aria-hidden="true" style="display: block; flex: none"><circle cx="100" cy="100" r="94" fill="#EE7D6C" stroke="#1F1A1C" stroke-width="6"/><g transform="translate(-6,0)"><rect x="56" y="30" width="18" height="134" fill="#1F1A1C"/><circle cx="114" cy="120" r="38" fill="#EFC760" stroke="#1F1A1C" stroke-width="14"/><path d="M93,122.0 A21,21 0 0 1 135,122.0 Z" fill="#75B983"/><path d="M93,122.0 A21,21 0 0 0 130.5,134.9 L117.2,122.0 Z" fill="#78A7EA"/><path d="M93,122 H135 A21,21 0 1 0 130.5,134.9" fill="none" stroke="#1F1A1C" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></svg><span class="word" style="font-size: 20px; line-height: 1">beacon east</span></a>
+<nav class="ft-links" aria-label="Footer"><a href="education.html">Education</a><a href="entrepreneurship.html">Entrepreneurship</a><a href="wash.html">WASH</a><a href="about.html">About</a></nav>
+</div>
+<div class="ft-row ft-contact">
+<span><a href="mailto:hello@beaconeastcharity.com">hello@beaconeastcharity.com</a><span class="ft-dot"> · </span><a href="tel:9022158181">902.215.8181</a></span>
+<span><a href="https://www.instagram.com/beaconeastcharity/" target="_blank" rel="noopener">Instagram</a><span class="ft-dot"> · </span><a href="https://www.facebook.com/BeaconEastCharity/" target="_blank" rel="noopener">Facebook</a></span>
+</div>
+<p class="ft-small">© 2026 Beacon East Humanitarian Organization · PEI · Registered charity 712161884 RR 0001 · <a href="https://apps.cra-arc.gc.ca/ebci/hacc/srch/pub/dsplyRprtngPrd/712161884RR0001" target="_blank" rel="noopener">CRA listing</a></p>
+</div>
+</footer>
+</div>
+</body></html>
